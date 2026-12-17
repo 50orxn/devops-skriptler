@@ -1,2 +1,4 @@
+
+
 #!/bin/bash
-echo "nginx servisi yoxlanilir"
+echo "ssh servisi yoxlanilir"
