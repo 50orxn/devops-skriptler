@@ -1,1 +1,1 @@
-Orxan — DevOps skriptləri: yoxla.sh, yedek.sh, haqqimda.sh
+Orxan — DevOps skriptləri: yoxla.sh, yedek.sh, haqqimda.sh, vaxt.sh
